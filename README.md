@@ -1,0 +1,1 @@
+The repository is created in the course of JS-testing-fixtures assignment on Hexlet.

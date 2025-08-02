@@ -1,0 +1,26 @@
+{
+  "name": "hexlet-fixtures-hw1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlizzardAZ/hexlet-js-testing-fixtures.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BlizzardAZ/hexlet-js-testing-fixtures/issues"
+  },
+  "homepage": "https://github.com/BlizzardAZ/hexlet-js-testing-fixtures#readme",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "eslint": "^9.32.0",
+    "globals": "^16.3.0",
+    "jest": "^29.7.0"
+  }
+}
